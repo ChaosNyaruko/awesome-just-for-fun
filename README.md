@@ -24,3 +24,6 @@ aHR0cHM6Ly9kaXNjb3JkLmdnL1JKZDVNcFN2eg==
 
 # [LLM 中的 RL （强化学习）](./resources/llm_rl_20261128.html)
 酒老师 @酒悦 拷打 AI 后声称 「娓娓道来，醍醐灌顶」😏 的 适用于面向 LLM 主流运用的RL 的演进和介绍
+
+# [explainshell-cli](https://github.com/NatumeMituan/explainshell-cli)
+运行复制粘贴来的 shell 命令前，看看它是做什么的，在 ai 时代大概没什么用的玩具
